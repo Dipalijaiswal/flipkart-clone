@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2874f0">
+  <meta name="description" content="Shop mobiles, home favourites, cricket gear and more at Flipkart Store.">
+  <title>Flipkart Store | Online Shopping</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="CSS/utils.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/responsive.css">
+  <script src="Js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar page-width" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Flipkart Store home">
+        <span class="brand-name">Flipkart</span>
+        <span class="brand-tagline">Explore <strong>Plus ✦</strong></span>
+      </a>
+
+      <form class="search" role="search" id="search-form">
+        <label class="sr-only" for="search-input">Search products</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" placeholder="Search for products, brands and more">
+        <button class="search-button" type="submit">Search</button>
+      </form>
+
+      <div class="header-actions">
+        <a class="header-link seller-link" href="about.html"><span aria-hidden="true">▣</span> Become a Seller</a>
+        <button class="login-button" type="button" id="login-button"><span aria-hidden="true">♟</span> Demo login</button>
+        <button class="cart-button" id="cart-open" type="button" aria-label="Open shopping cart">
+          <span aria-hidden="true">🛒</span>
+          <span>Cart</span>
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-width">
+      <nav class="category-nav" aria-label="Shop categories">
+        <a href="#catalog" data-category-filter="all" aria-pressed="true"><span class="category-icon" aria-hidden="true">✨</span><span>Top Offers</span></a>
+        <a href="#catalog" data-category-filter="grocery" aria-pressed="false"><span class="category-icon grocery-icon" aria-hidden="true">🛍️</span><span>Grocery</span></a>
+        <a href="#catalog" data-category-filter="mobiles" aria-pressed="false"><span class="category-icon" aria-hidden="true">📱</span><span>Mobiles</span></a>
+        <a href="#catalog" data-category-filter="fashion" aria-pressed="false"><span class="category-icon" aria-hidden="true">👕</span><span>Fashion</span></a>
+        <a href="#catalog" data-category-filter="electronics" aria-pressed="false"><span class="category-icon" aria-hidden="true">💻</span><span>Electronics</span></a>
+        <a href="#catalog" data-category-filter="home" aria-pressed="false"><span class="category-icon" aria-hidden="true">🛋️</span><span>Home</span></a>
+        <a href="#catalog" data-category-filter="appliances" aria-pressed="false"><span class="category-icon" aria-hidden="true">🧰</span><span>Appliances</span></a>
+        <a href="#deals"><span class="category-icon" aria-hidden="true">✈️</span><span>Travel</span></a>
+        <a href="#catalog" data-category-filter="sports" aria-pressed="false"><span class="category-icon" aria-hidden="true">🏏</span><span>Sports</span></a>
+      </nav>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">The Big Savings Sale</p>
+          <h1 id="hero-title">Great prices.<br><span>Even better deals.</span></h1>
+          <p>Shop top picks across mobiles, electronics, home and everyday essentials.</p>
+          <a class="hero-cta" href="#deals">Shop now <span aria-hidden="true">→</span></a>
+        </div>
+        <img class="hero-banner-art" src="img/slider1.svg" alt="">
+      </section>
+
+      <section class="deal-strip" id="deals" aria-label="Shopping benefits">
+        <div><span aria-hidden="true">🚚</span><p><strong>Free delivery</strong><small>On orders over ₹499</small></p></div>
+        <div><span aria-hidden="true">↩️</span><p><strong>Easy returns</strong><small>7-day return window</small></p></div>
+        <div><span aria-hidden="true">🔒</span><p><strong>Secure payments</strong><small>Shop with confidence</small></p></div>
+      </section>
+
+      <section class="catalog-toolbar" id="catalog" aria-label="Product catalogue controls">
+        <div>
+          <p class="section-kicker">Shop your favourites</p>
+          <p id="results-count" aria-live="polite">Showing all products</p>
+        </div>
+        <label for="sort-products">Sort by
+          <select id="sort-products">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </section>
+      <div class="search-feedback" id="search-feedback" role="status" aria-live="polite"></div>
+
+      <section class="product-section" id="cricket" aria-labelledby="cricket-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Gear up and play</p><h2 id="cricket-title">Cricket essentials</h2></div>
+          <a href="#cricket" class="section-link">View all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="English willow cricket bat" data-category="sports cricket">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Cricket bat and ball"></div>
+            <p class="product-category">CRICKET</p><h3>English Willow Bat</h3>
+            <p class="product-price">₹2,499 <del>₹3,499</del></p><p class="product-offer">28% off</p>
+            <button class="add-button" type="button" data-product="bat" data-title="English Willow Bat" data-price="2499">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="cricket batting gloves" data-category="sports cricket">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Sports gloves"></div>
+            <p class="product-category">CRICKET</p><h3>Batting Gloves</h3>
+            <p class="product-price">₹899 <del>₹1,299</del></p><p class="product-offer">30% off</p>
+            <button class="add-button" type="button" data-product="gloves" data-title="Batting Gloves" data-price="899">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="premium leather cricket ball" data-category="sports cricket">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Cricket match in a stadium"></div>
+            <p class="product-category">CRICKET</p><h3>Leather Cricket Ball</h3>
+            <p class="product-price">₹449 <del>₹599</del></p><p class="product-offer">25% off</p>
+            <button class="add-button" type="button" data-product="ball" data-title="Leather Cricket Ball" data-price="449">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="cricket helmet protective gear" data-category="sports cricket">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Cricket player ready to bat"></div>
+            <p class="product-category">CRICKET</p><h3>Pro Cricket Helmet</h3>
+            <p class="product-price">₹1,799 <del>₹2,499</del></p><p class="product-offer">28% off</p>
+            <button class="add-button" type="button" data-product="helmet" data-title="Pro Cricket Helmet" data-price="1799">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="furniture" aria-labelledby="furniture-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Make room for comfort</p><h2 id="furniture-title">Furniture bestsellers</h2></div>
+          <a href="#furniture" class="section-link">View all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="modern lounge chair" data-category="home furniture">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Modern wooden lounge chair"></div>
+            <p class="product-category">HOME</p><h3>Modern Lounge Chair</h3>
+            <p class="product-price">₹5,499 <del>₹7,999</del></p><p class="product-offer">31% off</p>
+            <button class="add-button" type="button" data-product="chair" data-title="Modern Lounge Chair" data-price="5499">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="soft textured sofa cushion" data-category="home furniture">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Soft decorative cushion"></div>
+            <p class="product-category">HOME</p><h3>Textured Cushion Set</h3>
+            <p class="product-price">₹799 <del>₹1,299</del></p><p class="product-offer">38% off</p>
+            <button class="add-button" type="button" data-product="cushions" data-title="Textured Cushion Set" data-price="799">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="wooden bedside table" data-category="home furniture">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Warm wooden furniture in a home"></div>
+            <p class="product-category">HOME</p><h3>Wooden Side Table</h3>
+            <p class="product-price">₹2,299 <del>₹3,299</del></p><p class="product-offer">30% off</p>
+            <button class="add-button" type="button" data-product="table" data-title="Wooden Side Table" data-price="2299">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="minimal table lamp" data-category="home furniture">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Minimal table lamp"></div>
+            <p class="product-category">HOME</p><h3>Minimal Table Lamp</h3>
+            <p class="product-price">₹1,199 <del>₹1,799</del></p><p class="product-offer">33% off</p>
+            <button class="add-button" type="button" data-product="lamp" data-title="Minimal Table Lamp" data-price="1199">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="phones" aria-labelledby="phones-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Power through your day</p><h2 id="phones-title">Phones &amp; electronics</h2></div>
+          <a href="#phones" class="section-link">View all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="smartphone long battery life" data-category="mobiles electronics">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Modern smartphone"></div>
+            <p class="product-category">MOBILES</p><h3>All-day 5G Smartphone</h3>
+            <p class="product-price">₹18,999 <del>₹22,999</del></p><p class="product-offer">17% off</p>
+            <button class="add-button" type="button" data-product="phone" data-title="All-day 5G Smartphone" data-price="18999">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="wireless bluetooth headphones" data-category="electronics audio">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Wireless over-ear headphones"></div>
+            <p class="product-category">AUDIO</p><h3>Wireless Headphones</h3>
+            <p class="product-price">₹1,999 <del>₹2,999</del></p><p class="product-offer">33% off</p>
+            <button class="add-button" type="button" data-product="headphones" data-title="Wireless Headphones" data-price="1999">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="laptop computer work study" data-category="electronics computers">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Laptop on a desk"></div>
+            <p class="product-category">COMPUTERS</p><h3>Everyday Slim Laptop</h3>
+            <p class="product-price">₹49,990 <del>₹59,990</del></p><p class="product-offer">16% off</p>
+            <button class="add-button" type="button" data-product="laptop" data-title="Everyday Slim Laptop" data-price="49990">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="portable bluetooth speaker" data-category="electronics audio">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Portable wireless speaker"></div>
+            <p class="product-category">AUDIO</p><h3>Portable Bluetooth Speaker</h3>
+            <p class="product-price">₹1,499 <del>₹2,199</del></p><p class="product-offer">32% off</p>
+            <button class="add-button" type="button" data-product="speaker" data-title="Portable Bluetooth Speaker" data-price="1499">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="fashion" aria-labelledby="fashion-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Fresh looks for every day</p><h2 id="fashion-title">Fashion favourites</h2></div>
+          <a href="#catalog" class="section-link" data-category-filter="fashion">Explore fashion <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="classic casual sneakers shoes" data-category="fashion footwear">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Red casual sneaker"></div>
+            <p class="product-category">FOOTWEAR</p><h3>Everyday Sneakers</h3>
+            <p class="product-price">₹1,799 <del>₹2,999</del></p><p class="product-offer">40% off</p>
+            <button class="add-button" type="button" data-product="sneakers" data-title="Everyday Sneakers" data-price="1799">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="sunglasses fashion accessories" data-category="fashion accessories">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Stylish sunglasses"></div>
+            <p class="product-category">ACCESSORIES</p><h3>Classic Sunglasses</h3>
+            <p class="product-price">₹699 <del>₹1,299</del></p><p class="product-offer">46% off</p>
+            <button class="add-button" type="button" data-product="sunglasses" data-title="Classic Sunglasses" data-price="699">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="wrist watch fashion accessories" data-category="fashion accessories">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Minimal wristwatch"></div>
+            <p class="product-category">ACCESSORIES</p><h3>Minimal Wristwatch</h3>
+            <p class="product-price">₹1,499 <del>₹2,499</del></p><p class="product-offer">40% off</p>
+            <button class="add-button" type="button" data-product="watch" data-title="Minimal Wristwatch" data-price="1499">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="backpack travel bag fashion" data-category="fashion bags">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Everyday backpack"></div>
+            <p class="product-category">BAGS</p><h3>Everyday Backpack</h3>
+            <p class="product-price">₹999 <del>₹1,799</del></p><p class="product-offer">44% off</p>
+            <button class="add-button" type="button" data-product="backpack" data-title="Everyday Backpack" data-price="999">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="grocery" aria-labelledby="grocery-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Everyday essentials</p><h2 id="grocery-title">Grocery &amp; daily needs</h2></div>
+          <a href="#catalog" class="section-link" data-category-filter="grocery">Explore grocery <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="coffee beans ground coffee grocery" data-category="grocery food">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Freshly brewed coffee"></div>
+            <p class="product-category">GROCERY</p><h3>Premium Ground Coffee</h3>
+            <p class="product-price">₹349 <del>₹499</del></p><p class="product-offer">30% off</p>
+            <button class="add-button" type="button" data-product="coffee" data-title="Premium Ground Coffee" data-price="349">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="honey organic grocery pantry" data-category="grocery food">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Jar of golden honey"></div>
+            <p class="product-category">GROCERY</p><h3>Pure Organic Honey</h3>
+            <p class="product-price">₹279 <del>₹399</del></p><p class="product-offer">30% off</p>
+            <button class="add-button" type="button" data-product="honey" data-title="Pure Organic Honey" data-price="279">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="green tea healthy grocery" data-category="grocery food">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Cup of green tea"></div>
+            <p class="product-category">GROCERY</p><h3>Daily Green Tea</h3>
+            <p class="product-price">₹199 <del>₹299</del></p><p class="product-offer">33% off</p>
+            <button class="add-button" type="button" data-product="greentea" data-title="Daily Green Tea" data-price="199">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="reusable water bottle kitchen" data-category="grocery kitchen">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Reusable water bottle"></div>
+            <p class="product-category">KITCHEN</p><h3>Reusable Water Bottle</h3>
+            <p class="product-price">₹399 <del>₹699</del></p><p class="product-offer">43% off</p>
+            <button class="add-button" type="button" data-product="bottle" data-title="Reusable Water Bottle" data-price="399">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="product-section" id="appliances" aria-labelledby="appliances-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Upgrade your home</p><h2 id="appliances-title">Home appliances</h2></div>
+          <a href="#catalog" class="section-link" data-category-filter="appliances">Explore appliances <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-name="blender mixer kitchen appliance" data-category="appliances kitchen">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Kitchen blender"></div>
+            <p class="product-category">KITCHEN</p><h3>Compact Kitchen Blender</h3>
+            <p class="product-price">₹2,199 <del>₹3,499</del></p><p class="product-offer">37% off</p>
+            <button class="add-button" type="button" data-product="blender" data-title="Compact Kitchen Blender" data-price="2199">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="coffee maker kitchen appliance" data-category="appliances kitchen">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Coffee maker"></div>
+            <p class="product-category">KITCHEN</p><h3>Drip Coffee Maker</h3>
+            <p class="product-price">₹3,299 <del>₹4,999</del></p><p class="product-offer">34% off</p>
+            <button class="add-button" type="button" data-product="coffeemaker" data-title="Drip Coffee Maker" data-price="3299">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="desk fan home appliance" data-category="appliances home">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Quiet table fan"></div>
+            <p class="product-category">HOME</p><h3>Quiet Table Fan</h3>
+            <p class="product-price">₹1,699 <del>₹2,499</del></p><p class="product-offer">32% off</p>
+            <button class="add-button" type="button" data-product="fan" data-title="Quiet Table Fan" data-price="1699">Add to cart</button>
+          </article>
+          <article class="product-card" data-name="vacuum cleaner home appliance" data-category="appliances home">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Modern vacuum cleaner"></div>
+            <p class="product-category">HOME</p><h3>Compact Vacuum Cleaner</h3>
+            <p class="product-price">₹4,499 <del>₹6,999</del></p><p class="product-offer">36% off</p>
+            <button class="add-button" type="button" data-product="vacuum" data-title="Compact Vacuum Cleaner" data-price="4499">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-panel" id="about">
+        <div><p class="section-kicker">A better way to shop</p><h2>Find your next favourite.</h2></div>
+        <p>Browse hand-picked deals across sports, home and electronics. Search for what you need, add it to your cart and enjoy a simple shopping experience.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-content">
+      <a class="brand footer-brand" href="index.html"><span class="brand-name">Flipkart</span><span class="brand-tagline">Explore <strong>Plus ✦</strong></span></a>
+      <p>Made for curious shoppers. © <span id="current-year"></span> Flipkart Store</p>
+      <a href="mailto:dipalijaiswal098@gmail.com">Contact us</a>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-heading">
+      <div><p class="section-kicker">Your picks</p><h2 id="cart-title">Shopping cart</h2></div>
+      <button class="icon-button" id="cart-close" type="button" aria-label="Close shopping cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-summary">
+      <p><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></p>
+      <small>This is a demo. No real payment is processed.</small>
+      <button class="checkout-button" id="checkout-button" type="button" disabled>Place demo order</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
